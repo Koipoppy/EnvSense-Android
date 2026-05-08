@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">环境感知智能助手</string>
+    <string name="tab_home">主页</string>
+    <string name="tab_brightness">亮度</string>
+    <string name="tab_habits">习惯</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="current_environment">当前环境</string>
+    <string name="today_overview">今日概览</string>
+    <string name="auto_brightness">自动亮度</string>
+    <string name="usage_time">使用时长</string>
+    <string name="environment_history">环境历史</string>
+
+    <string name="brightness_settings">亮度设置</string>
+    <string name="indoor_mode">室内模式</string>
+    <string name="outdoor_mode">户外模式</string>
+    <string name="night_mode">夜间模式</string>
+    <string name="brightness_level">亮度等级</string>
+
+    <string name="habit_analysis">习惯分析</string>
+    <string name="daily_usage">日使用量</string>
+    <string name="weekly_usage">周使用量</string>
+    <string name="sleep_pattern">睡眠规律</string>
+    <string name="environment_preference">环境偏好</string>
+
+    <string name="settings">设置</string>
+    <string name="data_management">数据管理</string>
+    <string name="clear_data">清除数据</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+
+    <string name="notification_channel_name">环境感知服务</string>
+    <string name="notification_channel_desc">用于环境状态感知和生活习惯记录的服务</string>
+    <string name="notification_title">环境感知智能助手运行中</string>
+    <string name="notification_content">正在监测环境状态和记录使用习惯</string>
+
+    <string name="env_indoor_bright">室内明亮</string>
+    <string name="env_indoor_dim">室内昏暗</string>
+    <string name="env_outdoor_day">户外白天</string>
+    <string name="env_outdoor_night">户外夜晚</string>
+    <string name="env_in_vehicle">乘车中</string>
+    <string name="env_resting">静止休息</string>
+    <string name="env_unknown">未知</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2196F3</color>
+    <color name="primary_variant">#1976D2</color>
+    <color name="secondary">#FFC107</color>
+    <color name="secondary_variant">#FFA000</color>
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_background">#000000</color>
+    <color name="on_surface">#000000</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <color name="env_indoor_bright">#4CAF50</color>
+    <color name="env_indoor_dim">#FF9800</color>
+    <color name="env_outdoor_day">#2196F3</color>
+    <color name="env_outdoor_night">#3F51B5</color>
+    <color name="env_in_vehicle">#9C27B0</color>
+    <color name="env_resting">#607D8B</color>
+    <color name="env_unknown">#9E9E9E</color>
+</resources>
